@@ -1,9 +1,10 @@
-* {
+/* * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
     font-family: gilroy;
     color: white;
+    /* background-color: black; 
 }
 
 html,
@@ -14,7 +15,7 @@ body {
 body{
     background-color: black;
 }
-#box{
+/*#box{
     height: 300px;
     width: 300px;
     background-color: crimson;
@@ -23,4 +24,45 @@ body{
     height: 300px;
     width: 300px;
     background-color: green;
+}
+#box3{
+    height: 300px;
+    width: 300px;
+    background-color: yellow;
+} 
+
+#nav{
+    /* background-color: red; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 50px;
+}
+
+#part-2{
+    display: flex;
+    gap: 50px; 
+}
+
+h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 100px;
+} */
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
 }
